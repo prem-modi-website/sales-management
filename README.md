@@ -2,6 +2,8 @@
 
 This guide will help you set up the Laravel project, configure the database, run migrations, start the queue worker, and import CSV records.
 
+And demofile.csv are uploaded in git repository for demo purpose.
+
 ---
 ## 1. Project Requirements
 PHP Version: 7.4
